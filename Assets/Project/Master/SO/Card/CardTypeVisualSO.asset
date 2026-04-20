@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07114ba4ee450eb4a9f835b467db2b2a, type: 3}
+  m_Name: CardTypeVisualSO
+  m_EditorClassIdentifier: 
+  FireBase: {fileID: -5803326232642827486, guid: c81da6aa9b9d82840b9e4153b0fb041b, type: 3}
+  WaterBase: {fileID: -314905706955760034, guid: 07012141597e90d4aa58e4da5805f52e, type: 3}
+  WindBase: {fileID: -2816882859900604239, guid: c41ed6b47454bcc48a63e92e6842d84d, type: 3}
+  NormalBase: {fileID: -576801563288989713, guid: aa36b75cbc5ddef43b927571cecb6271, type: 3}
+  HealBase: {fileID: 963461719858660133, guid: bd8e465c7bf3fd54a83bd28049f848c2, type: 3}
+  ArrowSprites:
+  - CardId: 18
+    ArrowSprite: {fileID: 5535676889922601364, guid: b5ed76ebbf26a5241b31020bee882d5a, type: 3}
+  - CardId: 19
+    ArrowSprite: {fileID: -5333512062725546869, guid: 2751462e997833143b7e8c9cbf156d28, type: 3}
+  - CardId: 20
+    ArrowSprite: {fileID: 8955554034975822056, guid: 8a3ba8b9e0c47db41b7bc45f11034bd4, type: 3}
+  - CardId: 22
+    ArrowSprite: {fileID: -2636217044711056190, guid: 7a4a25ee38ff4524ca6d8d70323754ef, type: 3}
+  - CardId: 23
+    ArrowSprite: {fileID: 1515421076034755060, guid: 9e7e9e27ed9c9a94a9c858d79b158171, type: 3}
+  - CardId: 24
+    ArrowSprite: {fileID: -2671023341524788273, guid: fcedf0dec3cc0c34ab4025b6e7d2a667, type: 3}
+  - CardId: 25
+    ArrowSprite: {fileID: 7873922131712041659, guid: 93c445668a8c46341b5be1f7b1a319a7, type: 3}
+  - CardId: 26
+    ArrowSprite: {fileID: 5638318622441764593, guid: 41407f4c3f07d024eacd19d17d5ededa, type: 3}
+  - CardId: 27
+    ArrowSprite: {fileID: -3423035701058821077, guid: 14809c00a7eb13646bd0df6c7810e497, type: 3}
+  - CardId: 28
+    ArrowSprite: {fileID: -1292622725501688688, guid: 7b985e6fbcca40844a81b4edf17138c8, type: 3}
+  - CardId: 29
+    ArrowSprite: {fileID: -4651234034774628911, guid: 18151ca8b182db3489bc73cb210f2c2a, type: 3}
+  - CardId: 30
+    ArrowSprite: {fileID: 8601620835199578921, guid: a8eca556db3464e428fda92322594448, type: 3}
+  - CardId: 31
+    ArrowSprite: {fileID: 6763864098724721068, guid: 862cd9f92f7737f47b8f8bea48f84174, type: 3}
+  - CardId: 32
+    ArrowSprite: {fileID: 7221501284427129301, guid: 8b630f9a7f604a14b805bc710999adde, type: 3}
+  - CardId: 33
+    ArrowSprite: {fileID: 1762737144879071010, guid: d8de2aea4c54d884eac800b5474fe3a9, type: 3}
+  - CardId: 1
+    ArrowSprite: {fileID: 7674444457697963803, guid: 9c7d1da17c952b647aba897253a191ba, type: 3}
+  - CardId: 2
+    ArrowSprite: {fileID: 8468622172287303614, guid: ede883beff6ed3c4abd146961c236686, type: 3}
+  - CardId: 3
+    ArrowSprite: {fileID: -2809321945472088944, guid: 2f90a672ce073c044a0d4fa39b8c850b, type: 3}
+  - CardId: 4
+    ArrowSprite: {fileID: 3468078538088190066, guid: c3a0c999ad0594447a4988f3bf94ec3a, type: 3}
+  - CardId: 5
+    ArrowSprite: {fileID: -2430633314972826547, guid: f8ed403cdab803e4e8e805d1c8a353ad, type: 3}
+  - CardId: 6
+    ArrowSprite: {fileID: 625650697384752192, guid: 41132817dbc23294db0fd5eb8f69a550, type: 3}
+  - CardId: 7
+    ArrowSprite: {fileID: 5563481980060013387, guid: b638de1e7b09333459af679aac0e5c48, type: 3}
+  - CardId: 10
+    ArrowSprite: {fileID: 3391416272234559255, guid: a122c1a4072362d409de9bdc9cee79b7, type: 3}
+  - CardId: 11
+    ArrowSprite: {fileID: -2101875920675645928, guid: fcbb7e4f5c67fb3419896404b2f63647, type: 3}
+  - CardId: 12
+    ArrowSprite: {fileID: -7048260396367154707, guid: 9dba898bebd9bf34f89131ed3dd743a5, type: 3}
+  - CardId: 13
+    ArrowSprite: {fileID: -8974430605998580812, guid: 285c8e4773b982144a11cc228f06f3e3, type: 3}
+  - CardId: 14
+    ArrowSprite: {fileID: 4345360871416273537, guid: 3f3fa864bcc7cd34598abb29a95fa885, type: 3}
+  - CardId: 15
+    ArrowSprite: {fileID: 6113747183984878720, guid: 551fdc9fd674c0b4fba015c457ed2c44, type: 3}
+  - CardId: 17
+    ArrowSprite: {fileID: 1160937994783741577, guid: 5b2c10cc908a8074f8285aef99b72cca, type: 3}
+  - CardId: 16
+    ArrowSprite: {fileID: -855804199963221009, guid: 34efbdfac5c9eec4a820f2eb67e28d0b, type: 3}
+  - CardId: 21
+    ArrowSprite: {fileID: 5787305207113673076, guid: 5569f5c15a912bf4dbad12a44289e85c, type: 3}
+  - CardId: 8
+    ArrowSprite: {fileID: 700551799967846077, guid: c1ab03397d776fa4ea2bd316286fc426, type: 3}
+  - CardId: 9
+    ArrowSprite: {fileID: -7131310221691244905, guid: 1db03e01b6133064b98856e25ad925dc, type: 3}
+  - CardId: 34
+    ArrowSprite: {fileID: 8601620835199578921, guid: a8eca556db3464e428fda92322594448, type: 3}
+  BaseSize: {x: 240, y: 320}
+  BaseOffset: {x: 0, y: 0}
+  ArrowSize: {x: 175, y: 175}
+  ArrowOffset: {x: -14.5, y: 12.5}
+  TorchSize: {x: 35, y: 52.5}
+  TorchRadius: 80
+  TorchOffset: {x: -14.5, y: 24}

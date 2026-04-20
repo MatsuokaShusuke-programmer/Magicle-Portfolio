@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991f8a444f53fc440abd6f39fbb4a25c, type: 3}
+  m_Name: Event_05
+  m_EditorClassIdentifier: 
+  Message1: "\u672C\u3092\u304B\u305F\u3069\u3063\u305F\u4E0D\u601D\u8B70\u306A\u796D\u58C7\u3092\u898B\u3064\u3051\u305F\u3002"
+  Message2: "\u624B\u6301\u3061\u306E\u9B54\u5C0E\u66F8\u306E\u4E2D\u304B\u3089\u3001\u300C{cardName}\u300D\u304C\u5149\u308A\u8F1D\u304F\u3002"
+  Message3: "\u796D\u58C7\u306E\u4E2D\u592E\u3078\u9B54\u6CD5\u3092\u3055\u3055\u3052\u305F\u3002"
+  Message4: "\u796D\u58C7\u306F\u95C7\u306B\u6EB6\u3051\u308B\u3088\u3046\u306B\u6D88\u3048\u305F\u3002"
+  RewardCards:
+  - {fileID: 11400000, guid: fa005aae0447d5e4b8cd078b24926dc3, type: 2}
+  - {fileID: 11400000, guid: 54cc5e786e069f341af2f3255b4a9239, type: 2}
+  RewardExp: 50

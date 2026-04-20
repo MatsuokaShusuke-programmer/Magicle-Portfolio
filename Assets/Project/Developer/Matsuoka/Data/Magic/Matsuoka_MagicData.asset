@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8cbbcccc862f2b4e9df1ac4a456a3a6, type: 3}
+  m_Name: Matsuoka_MagicData
+  m_EditorClassIdentifier: 
+  _name: "\u30C6\u30B9\u30C81"
+  Spells:
+  - IsLeft: 1
+    Direction: 8
+    IsStrong: 0
+  - IsLeft: 1
+    Direction: 4
+    IsStrong: 0
+  - IsLeft: 1
+    Direction: 2
+    IsStrong: 0
+  - IsLeft: 1
+    Direction: 6
+    IsStrong: 0
+  IsHeal: 0

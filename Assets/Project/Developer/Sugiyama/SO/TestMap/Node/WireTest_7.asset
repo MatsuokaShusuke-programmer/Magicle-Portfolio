@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1642bc1d26f00b0428e85eedf4e1306d, type: 3}
+  m_Name: WireTest_7
+  m_EditorClassIdentifier: 
+  Type: 0
+  NextNodes:
+  - {fileID: 11400000, guid: 1e235205cd3b9274c83e18f074c1ea52, type: 2}
+  - {fileID: 11400000, guid: d16ba37d60c2de6428bc8d1507eaa3a8, type: 2}
+  BattleData: {fileID: 11400000, guid: a0678d2cb14fe794489f4cb55e467872, type: 2}
+  ShopData: {fileID: 0}
+  EventData: {fileID: 0}

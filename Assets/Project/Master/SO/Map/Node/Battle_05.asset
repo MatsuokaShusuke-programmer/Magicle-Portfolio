@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1642bc1d26f00b0428e85eedf4e1306d, type: 3}
+  m_Name: Battle_05
+  m_EditorClassIdentifier: 
+  Type: 0
+  NextNodes:
+  - {fileID: 11400000, guid: 9134eecc92f86c640a407a0c733527e8, type: 2}
+  - {fileID: 11400000, guid: 966d9502440d62a42abfe94d1e7c7e36, type: 2}
+  - {fileID: 11400000, guid: 173612ec897dfff449a6e25089d5d547, type: 2}
+  BattleData: {fileID: 11400000, guid: 2acf673be31969b44b1ef7f582942341, type: 2}
+  ShopData: {fileID: 0}
+  EventData: {fileID: 0}

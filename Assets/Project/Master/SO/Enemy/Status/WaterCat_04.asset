@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31e7f64168c6ab4fbd6fd67831dae8d, type: 3}
+  m_Name: WaterCat_04
+  m_EditorClassIdentifier: 
+  EnemyStatsId: 3
+  EnemyName: Water Cat
+  EnemyMaxHp: 100
+  EnemyAttack: 5
+  EnemyType: 1
+  EnemyAttackInterval: 5
+  EnemyExp: 5
+  EnemyPrefab: {fileID: 1528768152149949207, guid: a6066a5745e2aa142add203fde39001d, type: 3}

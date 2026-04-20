@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31e7f64168c6ab4fbd6fd67831dae8d, type: 3}
+  m_Name: FireCat_06
+  m_EditorClassIdentifier: 
+  EnemyStatsId: 1
+  EnemyName: Fire Cat
+  EnemyMaxHp: 100
+  EnemyAttack: 5
+  EnemyType: 0
+  EnemyAttackInterval: 3
+  EnemyExp: 15
+  EnemyPrefab: {fileID: 8957586792151860107, guid: 6bd7b427d5df8184db4c87891a2839ca, type: 3}

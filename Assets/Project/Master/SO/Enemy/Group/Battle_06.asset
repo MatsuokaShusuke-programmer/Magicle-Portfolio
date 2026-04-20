@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04b500e5f89caf246913e7abfbc23fce, type: 3}
+  m_Name: Battle_06
+  m_EditorClassIdentifier: 
+  BattleId: 9
+  EnemyStatsList:
+  - {fileID: 11400000, guid: 91c3e9d3fc787264499eebfd029303fa, type: 2}
+  - {fileID: 11400000, guid: 589d567ba243ba84ba5b53c488fcaa73, type: 2}
+  - {fileID: 11400000, guid: b9ac06f86c42fa649b06eb5ec93bf29d, type: 2}
+  CoinMin: 50
+  CoinMax: 100
+  DropCards:
+  - {fileID: 11400000, guid: d0675d034972e0e4c9c2fe6dfe39333b, type: 2}
+  - {fileID: 11400000, guid: 5558aa2812616624a85b4749fbab6221, type: 2}
+  - {fileID: 11400000, guid: e6b97ec35bf4bef439a0c40024e08f55, type: 2}

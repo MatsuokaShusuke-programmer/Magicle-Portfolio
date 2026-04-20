@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a48785167ba496f4f95d99046dd5a81c, type: 3}
+  m_Name: TestShop_04
+  m_EditorClassIdentifier: 
+  Cards:
+  - {fileID: 11400000, guid: 56af7e02f90c3434fb6a916efb01facb, type: 2}
+  - {fileID: 11400000, guid: 13495d41aa001fd46bc30804b8537c63, type: 2}
+  - {fileID: 11400000, guid: e1fb379744aa6694cbf70dcd80a73ef4, type: 2}
+  - {fileID: 11400000, guid: 6ba9d70d545a59d43ab1f2fb5bc8cb72, type: 2}
+  - {fileID: 11400000, guid: 5558aa2812616624a85b4749fbab6221, type: 2}
+  SellLimit: 3

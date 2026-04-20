@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a47c284c0e8d4fb46b3dc8caa8305a6b, type: 3}
+  m_Name: Matsuoka_ShopData
+  m_EditorClassIdentifier: 
+  _name: "\u30C6\u30B9\u30C8"
+  _cards:
+  - {fileID: 11400000, guid: 5dedc844ef118224d923be7ead8ce9f0, type: 2}
+  - {fileID: 11400000, guid: c0cc99efcf5869b4584e15bcf157759d, type: 2}
+  - {fileID: 11400000, guid: c9f7b6fd5d64d794ca7e5771d7e42cef, type: 2}

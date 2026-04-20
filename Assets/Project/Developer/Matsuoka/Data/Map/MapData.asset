@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63510d19c6753dc4aa7610dadc5f8f6e, type: 3}
+  m_Name: MapData
+  m_EditorClassIdentifier: 
+  _name: 
+  MapRouts:
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 01000000
+  - _type: 2
+    NodeData: {fileID: 11400000, guid: 65f75f1dd5bc8f3498e1a8cca51a730e, type: 2}
+    NextNodeDataIndexes: 020000000300000004000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 050000000600000007000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 06000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 07000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0800000009000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0700000009000000
+  - _type: 2
+    NodeData: {fileID: 11400000, guid: 65f75f1dd5bc8f3498e1a8cca51a730e, type: 2}
+    NextNodeDataIndexes: 090000000a000000
+  - _type: 2
+    NodeData: {fileID: 11400000, guid: 65f75f1dd5bc8f3498e1a8cca51a730e, type: 2}
+    NextNodeDataIndexes: 0a0000000b000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0c000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0b0000000c0000000d000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0c0000000e000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 0e0000000f000000
+  - _type: 1
+    NodeData: {fileID: 11400000, guid: fae234331c2b46c4a9b6547b27c2fb24, type: 2}
+    NextNodeDataIndexes: 10000000
+  - _type: 1
+    NodeData: {fileID: 11400000, guid: fae234331c2b46c4a9b6547b27c2fb24, type: 2}
+    NextNodeDataIndexes: 110000001200000013000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 110000001200000013000000
+  - _type: 2
+    NodeData: {fileID: 11400000, guid: 65f75f1dd5bc8f3498e1a8cca51a730e, type: 2}
+    NextNodeDataIndexes: 00000000
+  - _type: 2
+    NodeData: {fileID: 11400000, guid: 65f75f1dd5bc8f3498e1a8cca51a730e, type: 2}
+    NextNodeDataIndexes: 110000001200000013000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 14000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 14000000
+  - _type: 0
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 15000000
+  - _type: 3
+    NodeData: {fileID: 11400000, guid: 4a099b4216b02ce48a23e142ef87f459, type: 2}
+    NextNodeDataIndexes: 15000000
